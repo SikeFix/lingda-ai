@@ -1,0 +1,22 @@
+name: 问题反馈 / Bug Report
+description: 反馈在使用灵答 LingDa 官网、控制台或浮窗时遇到的异常问题
+title: "[问题] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前可前往 [开发者接入中心](https://kf.keorigin.com/docs) 核对配置说明。**请勿在工单中泄露真实 API Key 或密钥凭据。**
+  - type: input
+    id: env
+    attributes:
+      label: 使用环境 / Environment
+      description: 浏览器、设备型号或接入页面地址（选填）
+      placeholder: Chrome 131 / iOS Safari / 官网控制台
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤与现象 / Steps & Details
+      description: 请描述具体操作步骤及异常表现，可附脱敏截图
+    validations:
+      required: true

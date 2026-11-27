@@ -1,0 +1,24 @@
+name: 功能建议 / Feature Request
+description: 为灵答 LingDa 提出新功能建议、行业场景需求或体验优化反馈
+title: "[需求] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢您向 **灵答 LingDa** 提出宝贵建议！您也可以在 [kf.keorigin.com](https://kf.keorigin.com/) 免费体验最新功能。
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景 / Use Case
+      description: 请简要描述您的业务场景或希望解决的问题
+      placeholder: 例如：希望客服浮窗支持某类电商平台验签 / 希望工单增加某项自动流转规则
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望方案 / Expected Behavior
+      description: 描述您期望实现的功能形态或交互体验
+    validations:
+      required: true

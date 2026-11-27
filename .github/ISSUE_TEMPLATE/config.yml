@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 🌐 访问灵答 LingDa 官网免费试用
+    url: https://kf.keorigin.com/
+    about: 免费注册创建团队，立即体验 AI 客服与业务 Agent 平台
+  - name: 📖 查看接入指南与开发者文档
+    url: https://kf.keorigin.com/docs
+    about: 网页浮窗接入、HMAC-SHA256 验签、MCP 与 OpenAPI 配置说明
