@@ -9,6 +9,7 @@
   <p>
     <a href="https://kf.keorigin.com/"><img src="https://img.shields.io/badge/Live%20Platform-kf.keorigin.com-2563EB?style=for-the-badge" alt="Live Platform" /></a>
     <a href="https://kf.keorigin.com/docs"><img src="https://img.shields.io/badge/Docs-Integration%20Guide-0F172A?style=for-the-badge" alt="Docs" /></a>
+    <a href="#official-qq-user-group-keo软件--1062413317"><img src="https://img.shields.io/badge/QQ%20Group-1062413317-0EA5E9?style=for-the-badge" alt="QQ Group 1062413317" /></a>
     <a href="https://github.com/SikeFix/lingda-ai/issues"><img src="https://img.shields.io/badge/Feedback-GitHub%20Issues-10B981?style=for-the-badge" alt="Issues" /></a>
   </p>
 
@@ -50,6 +51,14 @@
 - **Official Website**: [https://kf.keorigin.com/](https://kf.keorigin.com/)
 - **Developer Documentation**: [https://kf.keorigin.com/docs](https://kf.keorigin.com/docs)
 - **Feature Requests & Feedback**: [GitHub Issues](https://github.com/SikeFix/lingda-ai/issues)
+
+## Official QQ User Group (Keo软件 · 1062413317)
+
+Join the unified Keorigin official QQ user group **1062413317** (**Keo软件**, shared across all Keorigin software & apps):
+
+<div align="center">
+  <img src="./assets/keo-qq-group.jpg" alt="Keo Software Official QQ Group 1062413317 QR Code" width="240" />
+</div>
 
 ---
 

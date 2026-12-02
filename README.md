@@ -9,6 +9,7 @@
   <p>
     <a href="https://kf.keorigin.com/"><img src="https://img.shields.io/badge/在线体验-kf.keorigin.com-2563EB?style=for-the-badge" alt="官网体验" /></a>
     <a href="https://kf.keorigin.com/docs"><img src="https://img.shields.io/badge/开发者文档-Docs-0F172A?style=for-the-badge" alt="接入文档" /></a>
+    <a href="#官方用户交流群keo软件-qq群-1062413317"><img src="https://img.shields.io/badge/QQ用户群-1062413317-0EA5E9?style=for-the-badge" alt="QQ用户群 1062413317" /></a>
     <a href="https://github.com/SikeFix/lingda-ai/issues"><img src="https://img.shields.io/badge/反馈与建议-Issues-10B981?style=for-the-badge" alt="建议与反馈" /></a>
   </p>
 
@@ -70,6 +71,14 @@
 - **产品官网 & 在线工作台**：[https://kf.keorigin.com/](https://kf.keorigin.com/)
 - **接入指南与协议文档**：[https://kf.keorigin.com/docs](https://kf.keorigin.com/docs)
 - **功能需求与问题反馈**：欢迎在本仓库提交 [GitHub Issue](https://github.com/SikeFix/lingda-ai/issues)，或直接点击官网右下角「灵答官方智能客服」实时联系我们！
+
+## 官方用户交流群（Keo软件 · QQ群 1062413317）
+
+欢迎加入科原基算官方 QQ 用户交流群 **1062413317**（群名：**Keo软件**，科原旗下全部软件与服务通用）：
+
+<div align="center">
+  <img src="./assets/keo-qq-group.jpg" alt="Keo软件 官方 QQ 用户群 1062413317 二维码" width="240" />
+</div>
 
 ---
 
